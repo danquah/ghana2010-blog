@@ -1,0 +1,34 @@
+{
+  "name": "ghana2010-blog",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "scripts": {
+    "import:doc": "node scripts/import-doc.ts",
+    "prepare:post": "node scripts/prepare-post.ts",
+    "test:prepare-post": "node --test scripts/prepare-post.test.ts",
+    "test:import": "node --test scripts/import-doc.test.ts",
+    "test:photos": "node --test scripts/resize-photos.test.ts",
+    "test:social": "node --test scripts/social-metadata.test.ts",
+    "check:performance": "node scripts/check-performance.ts",
+    "test:performance": "node --test scripts/check-performance.test.ts",
+    "import:2010": "node scripts/import-takeout-2010.mjs",
+    "test:import-2010": "node --test scripts/import-takeout-2010.test.mjs",
+    "test:source-audit": "node --test scripts/audit-2010-source.test.mjs",
+    "test:reconcile": "node --test scripts/reconcile-2010-content.test.mjs",
+    "reconcile:content": "node scripts/reconcile-2010-content.mjs",
+    "build": "./.tools/hugo --minify",
+    "verify:archive": "node scripts/verify-archive.mjs",
+    "check:links": "node scripts/check-archive-links.mjs",
+    "test:links": "node --test scripts/check-archive-links.test.mjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "linkedom": "0.18.15",
+    "mdast-util-from-markdown": "2.1.0",
+    "smol-toml": "1.9.1",
+    "turndown": "7.2.5"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-12-07T15:25:15.960Z",
+  "source": "Google Takeout Blogger export for Ghana 2010; only LIVE posts/pages and LIVE comments attached to those published entries are published.",
+  "sourceFiles": {
+    "blogsAtom": "ghana2010-blogs.atom",
+    "commentsAtom": "ghana2010-comments.atom",
+    "takeoutZip": "part1.zip"
+  },
+  "counts": {
+    "livePostsInTakeout": 47,
+    "livePagesInTakeout": 3,
+    "excludedDraftPosts": 6,
+    "liveCommentsInTakeout": 66,
+    "importedComments": 66,
+    "unassociatedComments": 0,
+    "articleImages": 125,
+    "localizedImages": 125,
+    "takeoutAlbumMatches": 37,
+    "downloadedImages": 88,
+    "unavailableImages": 0,
+    "youtubeEmbeds": 18,
+    "mapEmbeds": 1
+  },
+  "displayTimeZone": "America/Los_Angeles",
+  "legacyRedirects": [
+    {
+      "from": "/2010_03_02_archive.html",
+      "to": "/2010/03/det-ghanesiske-tv-kkken-afsnit-1.html",
+      "reason": "single-post-daily-archive"
+    }
+  ],
+  "commentsPolicy": "Includes public comment display names (or “Anonym” when the export has no name), published timestamps, and sanitized public text only. Email, IP, profile URI, comment IDs, drafts, and comments without a published parent are omitted.",
+  "mediaPolicy": "Exact-basename matches from Takeout/Blogger/Albums/Ghana 2010 are preferred. Other Blogger-hosted images are downloaded from the original high-resolution image URL. Every source URL is retained in the public inventory; unsupported media gets a source-link fallback and an exception entry.",
+  "exceptions": [
+    {
+      "title": "Lidt mindre fisk, tak",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/Ghana2010EnUgesMad"
+    },
+    {
+      "title": "Fire smukke dage med sorg, minder og fest",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/MamasBegravelseBlogBilleder"
+    },
+    {
+      "title": "Opskrifter",
+      "kind": "legacy-daily-archive-redirect",
+      "detail": "/2010_03_02_archive.html → /2010/03/det-ghanesiske-tv-kkken-afsnit-1.html"
+    },
+    {
+      "title": "En dejlig påskeferie",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/PaskeferiePaEllisHideout"
+    },
+    {
+      "title": "Video fra Ida’s dataindsamling",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/IdasDataindsamling"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/idahoegstedt/5SunyaniWebalbum?feat=directlink"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/idahoegstedt/5SunyaniWebalbum02?feat=directlink"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/MamasBegravelseBlogBilleder"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/VandIGhana"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/idahoegstedt/SunyaniWebalbum4?feat=directlink"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/EnGaturISunyani"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/AkropongFeb"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/idahoegstedt/SunyaniWebalbum3?feat=directlink"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/idahoegstedt/SunyaniWebalbum2?feat=directlink"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/idahoegstedt/SunyaniWebalbum1?feat=directlink"
+    },
+    {
+      "title": "Billeder",
+      "kind": "legacy-photo-album",
+      "detail": "http://picasaweb.google.com/mads.danquah/Ghana2010CUCGGraduation"
+    }
+  ]
+}

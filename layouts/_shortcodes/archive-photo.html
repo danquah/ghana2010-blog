@@ -1,0 +1,23 @@
+{{- $name := .Get "src" -}}
+{{- $source := .Get "source" -}}
+{{- $caption := .Get "caption" -}}
+{{- $album := .Get "album" -}}
+{{- $hasCaption := or $caption $album -}}
+{{- $image := .Page.Resources.Get $name -}}
+{{- if not $image -}}
+{{- with .Get "linkAnchor" -}}<span class="archive-anchor" id="{{ . }}"></span>{{- end -}}
+{{- with .Get "linkName" -}}<span class="archive-anchor" id="{{ . }}"></span>{{- end -}}
+<figure class="post-image image-standard archive-photo" data-source="{{ $source }}"{{ with .Get "anchor" }} id="{{ . }}"{{ end }}><a href="{{ $source | safeURL }}"><img src="{{ $source | safeURL }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async"></a><figcaption>Billedet blev ikke arkiveret lokalt. <a href="{{ $source | safeURL }}">Åbn original billedkilde</a>.</figcaption></figure>
+{{- else if not (reflect.IsImageResourceProcessable $image) -}}
+{{- errorf "Archive photo %q in %s is not a processable image" $name .Page.File.Path -}}
+{{- else -}}
+{{- $image = $image.Filter images.AutoOrient -}}
+{{- $display := $image.Fit "1800x1800 webp q85" -}}
+{{- with .Get "linkAnchor" -}}<span class="archive-anchor" id="{{ . }}"></span>{{- end -}}
+{{- with .Get "linkName" -}}<span class="archive-anchor" id="{{ . }}"></span>{{- end -}}
+{{- if $hasCaption -}}<figure class="post-image image-standard archive-photo" data-source="{{ $source }}"{{ with .Get "anchor" }} id="{{ . }}"{{ end }}>{{- else -}}<span class="archive-photo" data-source="{{ $source }}"{{ with .Get "anchor" }} id="{{ . }}"{{ end }}>{{- end -}}
+<a href="{{ $display.RelPermalink }}" data-pswp-width="{{ $display.Width }}" data-pswp-height="{{ $display.Height }}" aria-label="Åbn billede"><img src="{{ $display.RelPermalink }}" alt="{{ .Get "alt" }}" width="{{ $display.Width }}" height="{{ $display.Height }}" loading="lazy" decoding="async" fetchpriority="low"{{ if ne $display.MediaType.SubType "gif" }} srcset="{{ range slice 480 960 }}{{ if lt . $display.Width }}{{ ($image.Resize (printf "%dx webp q75" .)).RelPermalink }} {{ . }}w, {{ end }}{{ end }}{{ $display.RelPermalink }} {{ $display.Width }}w" sizes="auto, (min-width: 1200px) 706px, (min-width: 992px) 745px, (min-width: 768px) 698px, calc(100vw - 30px)"{{ end }}></a>
+{{- with $caption -}}<figcaption>{{ . }}</figcaption>{{- end -}}
+{{- with $album -}}<figcaption class="archive-photo-source"><a href="{{ . | safeURL }}">Se billedets oprindelige fotoalbum</a></figcaption>{{- end -}}
+{{- if $hasCaption -}}</figure>{{- else -}}</span>{{- end -}}
+{{- end -}}

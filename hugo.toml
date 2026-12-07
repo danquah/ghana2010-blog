@@ -1,0 +1,58 @@
+baseURL = "https://ghana2010.danquah.dk/"
+locale = "da-DK"
+defaultContentLanguage = "da"
+title = "Ghana 2010"
+theme = "cleanwhite"
+enableRobotsTXT = true
+summaryLength = 45
+
+[[module.mounts]]
+source = 'assets'
+target = 'assets'
+
+[[module.mounts]]
+source = 'themes/cleanwhite/static/css/theme-variables.css'
+target = 'assets/css/theme-variables.css'
+
+[[module.mounts]]
+source = 'themes/cleanwhite/static/css/hugo-theme-cleanwhite.css'
+target = 'assets/css/hugo-theme-cleanwhite.css'
+
+[time]
+timeZone = "America/Los_Angeles"
+
+[pagination]
+pagerSize = 10
+
+[cascade.build]
+publishResources = false
+
+[params]
+header_image = "images/header.jpeg"
+headerAlt = "Den oprindelige Ghana 2010-header med papir, blade og et kompas."
+slogan = "Vores hverdag i Ghana – 2010"
+description = "Indlæg fra et ophold i Ghana i 2010 – hverdagsliv, rejser og møder."
+timeZone = "America/Los_Angeles"
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[[menu.main]]
+name = "Hjem"
+url = "/"
+weight = 10
+
+[[menu.main]]
+name = "Billeder"
+url = "/p/billeder.html"
+weight = 20
+
+[[menu.main]]
+name = "Opskrifter"
+url = "/p/opskrifter.html"
+weight = 30
+
+[[menu.main]]
+name = "Her bor vi"
+url = "/p/her-bor-vi.html"
+weight = 40

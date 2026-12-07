@@ -1,0 +1,408 @@
+{
+  "scope": "Normalized visible historical body text of LIVE posts/pages against built HTML; excludes scripts/styles, original media embeds and only known generated comment/media/photo UI. Public comment body text, display names and dates are also checked separately after deduplication and published-parent filtering. No source body excerpts, comment text/names, drafts or private author metadata are emitted. Formatting, image identity, alt/title text and playback require separate checks.",
+  "comparedEntries": 50,
+  "comparedComments": 66,
+  "discrepancies": 0,
+  "entries": [
+    {
+      "route": "/2010/05/ida-pa-marked.html",
+      "matches": true,
+      "sourceCharacters": 337,
+      "renderedCharacters": 337,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/en-sidste-video-fra-begravelsen.html",
+      "matches": true,
+      "sourceCharacters": 744,
+      "renderedCharacters": 744,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/pilotstudie-i-adidase.html",
+      "matches": true,
+      "sourceCharacters": 3361,
+      "renderedCharacters": 3361,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/01/fra-to-do-til-done-og-tilbage-igen.html",
+      "matches": true,
+      "sourceCharacters": 593,
+      "renderedCharacters": 593,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/her-bor-vi.html",
+      "matches": true,
+      "sourceCharacters": 330,
+      "renderedCharacters": 330,
+      "comments": 5,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/04/malaria-er-noget-skrammel.html",
+      "matches": true,
+      "sourceCharacters": 5265,
+      "renderedCharacters": 5265,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/graduation-pa-ghanesisk.html",
+      "matches": true,
+      "sourceCharacters": 3083,
+      "renderedCharacters": 3083,
+      "comments": 5,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/den-afrikanske-maskine.html",
+      "matches": true,
+      "sourceCharacters": 2461,
+      "renderedCharacters": 2461,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/07/tanker-ved-hjemkomst.html",
+      "matches": true,
+      "sourceCharacters": 2557,
+      "renderedCharacters": 2557,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/04/det-mest-velorganiserede-i-ghana.html",
+      "matches": true,
+      "sourceCharacters": 4656,
+      "renderedCharacters": 4656,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/dataindsamling.html",
+      "matches": true,
+      "sourceCharacters": 4518,
+      "renderedCharacters": 4518,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/nogle-gange-skal-man-fare-lidt-vild-for.html",
+      "matches": true,
+      "sourceCharacters": 1166,
+      "renderedCharacters": 1166,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/06/timbuktu-tur-retur.html",
+      "matches": true,
+      "sourceCharacters": 3006,
+      "renderedCharacters": 3006,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/06/resultater-af-idas-undersgelse.html",
+      "matches": true,
+      "sourceCharacters": 765,
+      "renderedCharacters": 765,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/04/fire-smukke-dage-med-sorg-minder-og.html",
+      "matches": true,
+      "sourceCharacters": 6185,
+      "renderedCharacters": 6185,
+      "comments": 5,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/04/det-ghanesiske-tv-kkken-brndende.html",
+      "matches": true,
+      "sourceCharacters": 221,
+      "renderedCharacters": 221,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/01/gang-og-lsning-af-bloggen.html",
+      "matches": true,
+      "sourceCharacters": 1628,
+      "renderedCharacters": 1628,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/01/det-er-her-vi-skal-bo.html",
+      "matches": true,
+      "sourceCharacters": 1608,
+      "renderedCharacters": 1608,
+      "comments": 3,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/det-ghanesiske-tv-kkken-afsnit-2.html",
+      "matches": true,
+      "sourceCharacters": 371,
+      "renderedCharacters": 371,
+      "comments": 3,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/nar-man-ikke-har-en-netto-nede-om.html",
+      "matches": true,
+      "sourceCharacters": 1753,
+      "renderedCharacters": 1753,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/01/tanker-fr-afrejse.html",
+      "matches": true,
+      "sourceCharacters": 1398,
+      "renderedCharacters": 1398,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/06/en-dag-pa-universitetet.html",
+      "matches": true,
+      "sourceCharacters": 287,
+      "renderedCharacters": 287,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/01/mads-eventyr-ud-i-kunsten-at-undervise.html",
+      "matches": true,
+      "sourceCharacters": 1321,
+      "renderedCharacters": 1321,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/p/opskrifter.html",
+      "matches": true,
+      "sourceCharacters": 2133,
+      "renderedCharacters": 2133,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/det-er-bedre-at-have-ondt-i-ballerne.html",
+      "matches": true,
+      "sourceCharacters": 2694,
+      "renderedCharacters": 2694,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/internet-og-mangel-pa-samme.html",
+      "matches": true,
+      "sourceCharacters": 3870,
+      "renderedCharacters": 3870,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/en-dejlig-paskeferie.html",
+      "matches": true,
+      "sourceCharacters": 345,
+      "renderedCharacters": 345,
+      "comments": 3,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/lidt-mindre-fisk-tak.html",
+      "matches": true,
+      "sourceCharacters": 2941,
+      "renderedCharacters": 2941,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/07/en-ghanesisk-familie.html",
+      "matches": true,
+      "sourceCharacters": 3908,
+      "renderedCharacters": 3908,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/04/cars-in-ghana-dont-kill-people.html",
+      "matches": true,
+      "sourceCharacters": 3884,
+      "renderedCharacters": 3884,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/06/fra-sunyani-til-sanga.html",
+      "matches": true,
+      "sourceCharacters": 3945,
+      "renderedCharacters": 3945,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/04/svar-pa-et-par-sprgsmal.html",
+      "matches": true,
+      "sourceCharacters": 6334,
+      "renderedCharacters": 6334,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/anoma-antu-bua-da.html",
+      "matches": true,
+      "sourceCharacters": 3046,
+      "renderedCharacters": 3046,
+      "comments": 3,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/det-ghanesiske-tv-kkken-afsnit-1.html",
+      "matches": true,
+      "sourceCharacters": 276,
+      "renderedCharacters": 276,
+      "comments": 6,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/video-fra-idas-dataindsamling.html",
+      "matches": true,
+      "sourceCharacters": 799,
+      "renderedCharacters": 799,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/01/turen-gar-til-sunyani.html",
+      "matches": true,
+      "sourceCharacters": 622,
+      "renderedCharacters": 622,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/06/ghana-burkina-faso-mali-afrika-er-ikke.html",
+      "matches": true,
+      "sourceCharacters": 3423,
+      "renderedCharacters": 3423,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/en-kretur-i-sunyani.html",
+      "matches": true,
+      "sourceCharacters": 456,
+      "renderedCharacters": 456,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/06/vi-er-ikke-hjemme.html",
+      "matches": true,
+      "sourceCharacters": 369,
+      "renderedCharacters": 369,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/p/billeder.html",
+      "matches": true,
+      "sourceCharacters": 2013,
+      "renderedCharacters": 2013,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/livet-pa-gaden.html",
+      "matches": true,
+      "sourceCharacters": 3665,
+      "renderedCharacters": 3665,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/vejret-i-sunyani.html",
+      "matches": true,
+      "sourceCharacters": 3205,
+      "renderedCharacters": 3205,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/mepaakyw-met-paanoo-mepaatj-meta-paano.html",
+      "matches": true,
+      "sourceCharacters": 3901,
+      "renderedCharacters": 3901,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/rastamandens-bnneret-det-ghanesiske-tv.html",
+      "matches": true,
+      "sourceCharacters": 425,
+      "renderedCharacters": 425,
+      "comments": 1,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/06/dogon-country.html",
+      "matches": true,
+      "sourceCharacters": 4087,
+      "renderedCharacters": 4087,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/02/kunster-at-undervise-i-praksis.html",
+      "matches": true,
+      "sourceCharacters": 2963,
+      "renderedCharacters": 2963,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/05/tjvask.html",
+      "matches": true,
+      "sourceCharacters": 672,
+      "renderedCharacters": 672,
+      "comments": 5,
+      "commentsMatch": true
+    },
+    {
+      "route": "/p/her-bor-vi.html",
+      "matches": true,
+      "sourceCharacters": 114,
+      "renderedCharacters": 114,
+      "comments": 0,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/03/nar-3-timer-tager-8-timer.html",
+      "matches": true,
+      "sourceCharacters": 4414,
+      "renderedCharacters": 4414,
+      "comments": 2,
+      "commentsMatch": true
+    },
+    {
+      "route": "/2010/04/uden-vand-og-drikke.html",
+      "matches": true,
+      "sourceCharacters": 3281,
+      "renderedCharacters": 3281,
+      "comments": 0,
+      "commentsMatch": true
+    }
+  ]
+}

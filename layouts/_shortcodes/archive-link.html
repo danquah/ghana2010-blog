@@ -1,0 +1,2 @@
+{{- $href := .Get "href" | strings.TrimPrefix "/" | relURL -}}
+<a href="{{ $href }}"{{ with .Get "title" }} title="{{ . }}"{{ end }}{{ with .Get "target" }} target="{{ . }}"{{ end }}{{ with .Get "rel" }} rel="{{ . }}"{{ end }}{{ with .Get "class" }} class="{{ . }}"{{ end }}{{ with .Get "id" }} id="{{ . }}"{{ end }}{{ with .Get "name" }} name="{{ . }}"{{ end }}{{ with .Get "aria-label" }} aria-label="{{ . }}"{{ end }}>{{ .Inner | safeHTML }}</a>

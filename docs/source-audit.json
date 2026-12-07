@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "sourceCounts": {
+    "blogsFeedEntries": 122,
+    "commentsFeedEntries": 6,
+    "byTypeAndStatus": {
+      "COMMENT LIVE": 72,
+      "PAGE LIVE": 3,
+      "POST DRAFT": 6,
+      "POST LIVE": 47
+    },
+    "publishedPosts": 47,
+    "publishedPages": 3,
+    "draftsExcluded": 6,
+    "publishedPostsByArchiveMonth": {
+      "2010-01": 6,
+      "2010-02": 8,
+      "2010-03": 8,
+      "2010-04": 7,
+      "2010-05": 9,
+      "2010-06": 7,
+      "2010-07": 2
+    }
+  },
+  "comments": {
+    "liveRecordsAcrossFeeds": 72,
+    "uniqueLiveCommentsAfterIdDeduplication": 66,
+    "duplicateIdsAcrossFeeds": 6,
+    "duplicateGroupsWithConflictingParentStatusOrContent": 0,
+    "parentOwnership": {
+      "LIVE_POST": 66
+    }
+  },
+  "contentAudit": {
+    "features": {
+      "publishedEntries": 50,
+      "images": 125,
+      "imagesWithAlt": 103,
+      "imagesWithoutAlt": 22,
+      "imagesInsideTables": 0,
+      "imagesInsideLinks": 121,
+      "imagesInsideLinksWithoutAlt": 22,
+      "imageLinkAnchorsWithoutText": 121,
+      "semanticCaptionElements": 0,
+      "elementsWithId": 99,
+      "fragmentLinks": 0,
+      "tables": 0,
+      "objectEmbeds": 18,
+      "embedElements": 18,
+      "legacyYoutubeFlashEmbeds": 18,
+      "iframeEmbeds": 1,
+      "videoOrAudioElements": 0,
+      "srcsetAttributes": 0
+    },
+    "hosts": {
+      "anchorHosts": {
+        "blogger.googleusercontent.com": 120,
+        "danquah.dk": 1,
+        "ghana2010.danquah.dk": 5,
+        "maps.google.dk": 1,
+        "picasaweb.google.com": 15,
+        "www.youtube.com": 6
+      },
+      "imageHosts": {
+        "blogger.googleusercontent.com": 125
+      },
+      "embedHosts": {
+        "maps.google.dk": 1,
+        "www.youtube.com": 18
+      }
+    },
+    "internalLinks": {
+      "perEntryLegacyHostDestinations": 5,
+      "perEntryTargetsMappedToLiveRoutes": 4,
+      "perEntryTargetsNotMappedToLiveRoutes": 0,
+      "perEntryTargetsMappedViaVerifiedRedirects": 1,
+      "perEntryFragmentTargets": 0,
+      "perEntryDefinedAnchors": 99
+    },
+    "routes": {
+      "livePublishedEntriesWithRoute": 50,
+      "uniqueLivePublishedRoutes": 50,
+      "duplicateLivePublishedRoutes": 0,
+      "pageRoutes": 3,
+      "publishedPageRoutes": [
+        "/p/billeder.html",
+        "/p/her-bor-vi.html",
+        "/p/opskrifter.html"
+      ]
+    },
+    "albumComparison": {
+      "albumFiles": 45,
+      "albumFilesByExtension": {
+        "jpg": 41,
+        "png": 4
+      },
+      "imageSrcBasenameMatches": 33,
+      "imageSrcBasenameUnmatched": 92,
+      "method": "Case-insensitive exact filename-basename comparison after removing Blogger duplicate suffixes; this is only a heuristic, not evidence that unmatched images are absent."
+    }
+  },
+  "inventoryCoverage": {
+    "available": true,
+    "complete": true,
+    "routesComplete": true,
+    "sourcePublishedRoutes": 50,
+    "inventoryRoutes": 50,
+    "missingCount": 0,
+    "extraCount": 0,
+    "duplicateCount": 0,
+    "media": {
+      "available": true,
+      "sourcePhotos": 125,
+      "inventoryPhotos": 125,
+      "sourceEmbeds": 19,
+      "inventoryEmbeds": 19,
+      "sourceInternalLinkTargets": 5,
+      "sourceUnmappedInternalLinkTargets": 0,
+      "inventoryInternalLinkTargets": 5,
+      "sourceDefinedAnchors": 99,
+      "inventoryDefinedAnchors": 99,
+      "photosMatch": true,
+      "embedsMatch": true,
+      "internalLinkTargetsMatch": true,
+      "definedAnchorsMatch": true
+    }
+  },
+  "privacy": {
+    "includesSourceTitles": false,
+    "includesDraftTitlesOrBodies": false,
+    "includesAuthorNamesOrEmails": false,
+    "includesRawFeedContent": false,
+    "includesMediaExif": false,
+    "includesSourceEntryIds": false
+  }
+}

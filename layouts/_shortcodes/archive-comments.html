@@ -1,0 +1,12 @@
+{{- with .Page.Params.comments -}}
+<section class="archive-comments" aria-labelledby="archive-comments-title">
+  <h2 id="archive-comments-title">Kommentarer</h2>
+  {{- range . }}
+  {{- $commentDate := time.In site.Params.timeZone (time.AsTime .date) -}}
+  <article class="archive-comment">
+    <header><strong>{{ .name | htmlEscape }}</strong> · <time datetime="{{ .date }}">{{ time.Format "2. January 2006 kl. 15:04" $commentDate }}</time></header>
+    <div class="archive-comment-content">{{ .html | safeHTML }}</div>
+  </article>
+  {{- end }}
+</section>
+{{- end -}}
