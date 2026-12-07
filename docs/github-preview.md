@@ -8,7 +8,8 @@ Preview address: https://danquah.github.io/ghana2010-blog/
 - Generated preview was pushed to `gh-pages` at `09220d8053a4f8669cffb791d5dd83da1f59b792`.
 - The build uses Hugo 0.170.1, the `preview` environment and the default GitHub project URL. `.nojekyll`, noindex and crawler restrictions are present; no custom domain is configured.
 - Both root-domain and project-prefix builds passed archive, body-text and public-comment verification. All 38 runnable tests and the mobile performance check passed.
-- The live URL returned 404 immediately after upload because Pages was not yet enabled. The owner was given the one-time setup instruction: Settings → Pages → Deploy from a branch → gh-pages → / (root) → Save. Do not describe the live site as verified until HTTP checks succeed after enablement.
+- Pages is now enabled and its deployment workflow succeeded. Live HTTP checks return 200 for the homepage, an original post, Billeder, Opskrifter, page 2 and the March 2 alias. The stylesheet, navigation JS and original header image also return 200 under the project prefix. The live homepage retains `noindex, nofollow`.
+- The source Check archive workflow passed for the imported source revision. Visual phone interaction and external media playback remain separate review work.
 
 ## Updating
 

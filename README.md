@@ -4,8 +4,9 @@ A static Hugo recreation of the public Ghana 2010 Blogger archive. The site keep
 
 **Repository:** https://github.com/danquah/ghana2010-blog
 
-**Preview address:** https://danquah.github.io/ghana2010-blog/ (available after
-GitHub Pages is enabled for `gh-pages` / root).
+**Live preview:** https://danquah.github.io/ghana2010-blog/
+
+GitHub Pages is enabled for `gh-pages` / root.
 
 `main` contains the editable Hugo source; `gh-pages` contains generated preview
 files only. No history from the 2022 or 2026 repositories is included.
