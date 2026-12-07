@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-CkXRF2sIGJk.jpg"
 title: "En køretur i Sunyani"
 date: "2010-02-16T06:43:00.000-08:00"
 url: "/2010/02/en-kretur-i-sunyani.html"

@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-n20JKmkQnXE.jpg"
 title: "En dejlig påskeferie"
 date: "2010-05-14T01:53:00.000-07:00"
 url: "/2010/05/en-dejlig-paskeferie.html"

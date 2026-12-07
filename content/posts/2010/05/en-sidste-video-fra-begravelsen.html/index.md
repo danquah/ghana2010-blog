@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-fwdi9QerykM.jpg"
 title: "En sidste video fra begravelsen"
 date: "2010-05-11T02:39:00.000-07:00"
 url: "/2010/05/en-sidste-video-fra-begravelsen.html"

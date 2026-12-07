@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-U4KYGO3H0JY.jpg"
 title: "Vi er ikke hjemme"
 date: "2010-06-03T08:50:00.000-07:00"
 url: "/2010/06/vi-er-ikke-hjemme.html"

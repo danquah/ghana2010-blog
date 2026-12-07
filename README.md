@@ -37,6 +37,15 @@ preview URL above, verifying the output, and copying only generated files to
 `gh-pages` with `.nojekyll`. Legacy photo-resize tests additionally require
 ImageMagick 7 (`magick`), which is not installed in the original workspace.
 
+## Video thumbnails
+
+`npm run prepare:video-thumbnails` fills missing thumbnails on published video
+posts using the first YouTube iframe. Images are stored locally in each post's
+bundle, with a high-quality fallback when the maximum-resolution thumbnail is
+unavailable. Existing thumbnail fields are left untouched. Run this again after
+re-importing source content if needed. Thumbnails are committed; builds do not
+need to contact YouTube to fetch them.
+
 ## Re-import from Google Takeout
 
 The raw Blogger Atom exports and `part1.zip` are private source material and must stay outside the repository. Supply their paths explicitly when re-importing:

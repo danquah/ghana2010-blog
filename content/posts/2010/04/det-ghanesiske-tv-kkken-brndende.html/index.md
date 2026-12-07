@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-CyuF3K4du8k.jpg"
 title: "Det Ghanesiske TV-køkken: Brændende Kærlighed"
 date: "2010-04-01T08:00:00.000-07:00"
 url: "/2010/04/det-ghanesiske-tv-kkken-brndende.html"

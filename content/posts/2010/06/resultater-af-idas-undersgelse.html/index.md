@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-XyMSH3M7Sgs.jpg"
 title: "Resultater af Ida's undersøgelse"
 date: "2010-06-10T08:00:00.000-07:00"
 url: "/2010/06/resultater-af-idas-undersgelse.html"

@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-i7D9EQ9iZsQ.jpg"
 title: "Det Ghanesiske TV-køkken afsnit 2"
 date: "2010-03-07T11:00:00.000-08:00"
 url: "/2010/03/det-ghanesiske-tv-kkken-afsnit-2.html"

@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-N-Cj4vDn3JI.jpg"
 title: "Her bor vi"
 date: "2010-03-16T01:24:00.000-07:00"
 url: "/2010/03/her-bor-vi.html"

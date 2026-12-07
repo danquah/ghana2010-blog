@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-ZgwuCPIBDEU.jpg"
 title: "En dag på universitetet"
 date: "2010-06-07T08:14:00.000-07:00"
 url: "/2010/06/en-dag-pa-universitetet.html"

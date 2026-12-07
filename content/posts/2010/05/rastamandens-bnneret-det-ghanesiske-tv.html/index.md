@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-GdiuwlCO6rY.jpg"
 title: "Rastamandens Bønneret (Det Ghanesiske TV-Køkken)"
 date: "2010-05-04T02:47:00.000-07:00"
 url: "/2010/05/rastamandens-bnneret-det-ghanesiske-tv.html"

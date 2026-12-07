@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-rjxRgHqQfYw.jpg"
 title: "Ida på marked"
 date: "2010-05-20T09:00:00.000-07:00"
 url: "/2010/05/ida-pa-marked.html"

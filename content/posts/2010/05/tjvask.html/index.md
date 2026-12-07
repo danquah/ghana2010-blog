@@ -1,4 +1,5 @@
 ---
+thumbnail: "youtube-SCzn-opiKhI.jpg"
 title: "Tøjvask"
 date: "2010-05-28T01:53:00.000-07:00"
 url: "/2010/05/tjvask.html"
