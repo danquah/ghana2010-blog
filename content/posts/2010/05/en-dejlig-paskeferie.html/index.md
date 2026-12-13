@@ -19,7 +19,7 @@ comments:
 {{< rawhtml >}}
 Vi tilbragte påsken ved havet, det tog ikke overraskende en del tid at komme frem til "Ellis Hideout", men det var det hele værd!<br>
 <br>
-I kan se billeder fra vores ferie <a href="http://picasaweb.google.com/mads.danquah/PaskeferiePaEllisHideout">her på Picasa</a><br>
+I kan se billeder fra vores ferie <a href="https://photos.app.goo.gl/PV3o8bm9QmSmsCwG7">her på Google Fotos</a><br>
 <br>
 Og sørme om vi ikke også har lavet en lille video.<br>
 <br>
