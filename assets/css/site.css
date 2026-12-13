@@ -1,42 +1,103 @@
 [data-theme="light"] {
-  --color-bg: #211c15;
+  --color-bg: #000;
+  --archive-serif: Georgia, 'Times New Roman', serif;
   --archive-paper: #fef8e6;
-  --bg-mobile-menu: var(--archive-paper);
   --bg-pager: var(--archive-paper);
   --color-text-main: #392f25;
   --color-primary: #7e5025;
   --color-border: #d6c9aa;
   --link-color-post: var(--color-primary);
   --link-hover: #573516;
-  --navbar-text-hover: var(--color-primary);
   --selection-bg: var(--color-primary);
 }
 
-/* Preserve the 2010 wood/paper header and cream panels on a dark canvas. */
+/* In the original 960 × 196 artwork, the sheet runs from x=70 to x=889. */
+.archive-header { position: relative; max-width: 960px; margin-inline: auto; }
+.archive-art { position: relative; }
+.archive-paper { display: block; width: 100%; height: auto; }
+.archive-leaves {
+  position: absolute;
+  top: 0;
+  left: 1.15%;
+  width: 13.54%;
+  height: auto;
+  pointer-events: none;
+}
+.archive-label {
+  position: absolute;
+  left: 15.625%;
+  top: 50%;
+  color: var(--color-primary);
+  font: bold clamp(22px, 3.125vw, 30px)/1.1 'Times New Roman', serif;
+}
+.archive-label h1 { margin: 0; font: inherit; }
+.archive-label a { color: inherit; }
+.archive-label span {
+  display: block;
+  margin-top: 3px;
+  color: #59442e;
+  font: bold clamp(10px, 1.25vw, 12px)/1.3 'Trebuchet MS', sans-serif;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.archive-menu {
+  position: absolute;
+  inset: auto 9% 9% 44%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  transition: none;
+  font: bold 16px/1.3 var(--archive-serif);
+}
+.archive-menu a { padding: 10px 6px; border-bottom: 3px solid transparent; color: #754928; }
+.archive-menu a:is(:hover, :focus-visible, [aria-current]) { border-color: #bc8d46; text-decoration: none; }
 main {
-  position: relative;
-  z-index: 2;
-  width: min(1170px, calc(100% - clamp(24px, 6vw, 88px)));
-  margin: clamp(-38px, -3vw, -16px) auto 0;
-  padding: clamp(14px, 2vw, 28px) 0 30px;
+  width: min(819px, 85.3125%);
+  margin-inline: auto;
+  padding: 8px 0 30px;
   background: var(--archive-paper);
-  border-radius: 6px;
-  box-shadow: 0 8px 26px rgb(81 40 18 / .14);
 }
 main > .container { width: 100%; }
+main .post-container, .archive-heading {
+  float: none;
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: clamp(18px, 5vw, 48px);
+}
+.archive-heading { margin-bottom: 14px; color: var(--color-primary); }
+.archive-heading h1 {
+  margin: 0;
+  font: bold clamp(26px, 3.6vw, 34px)/1.15 var(--archive-serif);
+  overflow-wrap: anywhere;
+}
+.archive-heading .post-date { font-size: 15px; }
+.prose > p:first-child { margin-top: 0; }
+
+@media (max-width: 767px) {
+  /* Keep the label readable and crop the far side of the wood on small screens. */
+  .archive-header { overflow: hidden; }
+  .archive-art { width: max(660px, 117.22%); transform: translateX(-7.29%); }
+  .archive-leaves { display: none; }
+  .archive-menu { inset: auto 2% 9% 43%; }
+  main { width: 100%; padding-top: 18px; }
+}
+@media (max-width: 639px) {
+  .archive-menu {
+    position: relative;
+    inset: auto;
+    padding-bottom: 3px;
+    font-size: clamp(14px, 3.8vw, 16px);
+    background: var(--archive-paper);
+    border-bottom: 1px solid var(--color-border);
+  }
+}
 
 .skip-link { position: absolute; top: -100px; left: 16px; z-index: 10; padding: 10px 16px; color: #222; background: #fff; }
 .skip-link:focus { top: 10px; }
 a:focus-visible, button:focus-visible { outline: 3px solid #7e5025; outline-offset: 4px; }
-.intro-header { position: relative; overflow: hidden; margin-bottom: 0; background: #3d3326; }
-.masthead-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
-.intro-header::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(41 24 11 / .70), rgb(41 24 11 / .41) 55%, rgb(41 24 11 / .16)); }
-.intro-header > .container { position: relative; z-index: 1; }
-.intro-header h1, .intro-header .subheading, .intro-header .meta { text-shadow: 0 1px 8px rgb(0 0 0 / .4); }
-.navbar-custom a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
-.home-content { padding-inline: 15px; }
 .home-intro { margin-block: 0 24px; }
-.post-tiles { display: grid; gap: 36px 32px; }
+.post-tiles { display: grid; gap: 32px 22px; }
+.post-preview > a > .post-title, .album-card strong { font-family: var(--archive-serif); }
 .post-tiles .post-preview { overflow: visible; overflow-wrap: anywhere; }
 .post-tiles .post-preview > a { display: block; }
 .post-preview-meta {
@@ -85,7 +146,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7e5025; outline-offs
 .post-thumbnail-frame {
   display: block;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 3px;
   margin-block-end: 14px;
 }
 .post-tiles .post-thumbnail {
@@ -118,8 +179,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7e5025; outline-offs
   .post-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-@media (min-width: 992px) {
+@media (min-width: 960px) {
   .post-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .post-tiles .post-preview > a > .post-title { font-size: 23px; }
 }
 
 .prose { overflow-wrap: break-word; }
@@ -128,7 +190,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7e5025; outline-offs
 .prose img, .prose video { max-width: 100%; height: auto; }
 .album-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 28px 22px;
   margin-block: 24px 40px;
 }
@@ -171,26 +233,5 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7e5025; outline-offs
 .post-container .pager a { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
 
 @media (max-width: 767px) {
-  #huxblog_navbar:not(.in) { visibility: hidden; }
-  #huxblog_navbar .navbar-collapse { height: auto; }
   .gallery { gap: 12px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  #huxblog_navbar, #huxblog_navbar .navbar-collapse, #huxblog_navbar li { transition: none; -webkit-transition: none; }
-}
-
-.intro-header .site-heading,
-.intro-header .post-heading {
-  padding: 105px 0 80px;
-}
-
-.intro-header-home .site-heading {
-  min-height: clamp(280px, 30vw, 420px);
-  justify-content: flex-start;
-}
-.intro-header-home .masthead-image { object-position: center top; }
-.intro-header .site-heading {
-  display: flex;
-  flex-direction: column;
 }

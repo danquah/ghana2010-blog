@@ -18,9 +18,6 @@
   {{ with $styles | resources.Concat "css/site-bundle.css" | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{ end }}
-  {{ with resources.Get "js/navigation.js" | minify | fingerprint }}
-    <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
-  {{ end }}
   {{ if and .IsPage (strings.Contains .Content "data-pswp-width=") }}
     {{ $vendor := "vendor/photoswipe-5.4.4/" }}
     {{ $styles := slice (resources.Get (print $vendor "photoswipe.css")) (resources.Get "css/photo-lightbox.css") }}
@@ -36,9 +33,15 @@
 </head>
 <body>
   <a class="skip-link" href="#indhold">Gå til indhold</a>
-  {{ partial "nav.html" . }}
   {{ partial "masthead.html" . }}
   <main id="indhold" tabindex="-1">
+    {{ if not .IsHome }}
+      <header class="archive-heading">
+        {{ if and .IsPage (eq .Section "posts") }}{{ partial "date.html" . }}{{ end }}
+        <h1>{{ if eq .Kind "404" }}Siden findes ikke{{ else }}{{ .Title }}{{ end }}</h1>
+        {{ with .Description }}<span>{{ . }}</span>{{ end }}
+      </header>
+    {{ end }}
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}

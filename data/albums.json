@@ -1,16 +1,16 @@
 [
-  {"id":"ZqNCvDZ8Cbb9C1kG6", "title":"Sunyani 6 · De sidste dage i maj", "dates":"17.–28. maj", "caption":"Idas sidste billeder fra Sunyani."},
-  {"id":"5c3VHXB9oKdu2VcdA", "title":"Sunyani 5", "dates":"10. april – 14. maj", "caption":"Idas billeder fra april og maj, nu samlet i ét album."},
-  {"id":"PV3o8bm9QmSmsCwG7", "title":"Påskeferie på Ellis Hideout", "dates":"7.–11. maj", "slug":"PaskeferiePaEllisHideout"},
-  {"id":"8HVjBcFaZd1h1sLm8", "title":"Mamas begravelse i Akropong", "dates":"16.–19. april", "slug":"MamasBegravelseBlogBilleder"},
-  {"id":"aegA7qZETESuNzL98", "title":"Vand i Ghana", "dates":"12.–14. april", "slug":"VandIGhana"},
-  {"id":"Xjr9pSPMdexnGP2L9", "title":"Idas dataindsamling", "dates":"10. april", "slug":"IdasDataindsamling"},
-  {"id":"ayXYmbYuKdCXhbgMA", "title":"Sunyani 4 · Målinger", "dates":"22. marts – 8. april", "caption":"Endnu en gang en masse fra dataindsamlingen – især billeder af Ida, der laver målinger."},
-  {"id":"6RJJS7BxdZTb1azk8", "title":"En gåtur i Sunyani", "dates":"21. marts", "slug":"EnGaturISunyani"},
-  {"id":"MLxHza9RsQ6GL1KY9", "title":"Sunyani 3 · Ida i aktion", "dates":"10.–20. marts", "caption":"Billeder fra dataindsamlingen med Idas egne billedtekster."},
+  {"id":"YzHR6kb29vwu3ch36", "title":"Sunyani 1 · Hverdagen begynder", "dates":"29. januar – 22. februar", "caption":"Vejning på sundhedsadministrationen, gåturen til og fra arbejde og en søndag ved poolen."},
+  {"id":"qQs4t1NXD4uq3PuL7", "title":"En uges mad", "dates":"13.–14. februar", "slug":"Ghana2010EnUgesMad"},
+  {"id":"ahSgjNkuEr4gtuLA9", "title":"Dimission på universitetet", "dates":"14. februar", "slug":"Ghana2010CUCGGraduation"},
   {"id":"aEvxToAvGF9rcbhd8", "title":"Sunyani 2 · Pilotstudiet", "dates":"24. februar – 4. marts", "caption":"Fra Akropong og de forskellige steder, hvor Ida lavede sit pilotstudie."},
   {"id":"e4QfAkVw51fbMwQW6", "title":"På besøg i Akropong", "dates":"26.–27. februar", "slug":"AkropongFeb"},
-  {"id":"YzHR6kb29vwu3ch36", "title":"Sunyani 1 · Hverdagen begynder", "dates":"29. januar – 22. februar", "caption":"Vejning på sundhedsadministrationen, gåturen til og fra arbejde og en søndag ved poolen."},
-  {"id":"ahSgjNkuEr4gtuLA9", "title":"Dimission på universitetet", "dates":"14. februar", "slug":"Ghana2010CUCGGraduation"},
-  {"id":"qQs4t1NXD4uq3PuL7", "title":"En uges mad", "dates":"13.–14. februar", "slug":"Ghana2010EnUgesMad"}
+  {"id":"MLxHza9RsQ6GL1KY9", "title":"Sunyani 3 · Ida i aktion", "dates":"10.–20. marts", "caption":"Billeder fra dataindsamlingen med Idas egne billedtekster."},
+  {"id":"6RJJS7BxdZTb1azk8", "title":"En gåtur i Sunyani", "dates":"21. marts", "slug":"EnGaturISunyani"},
+  {"id":"ayXYmbYuKdCXhbgMA", "title":"Sunyani 4 · Målinger", "dates":"22. marts – 8. april", "caption":"Endnu en gang en masse fra dataindsamlingen – især billeder af Ida, der laver målinger."},
+  {"id":"Xjr9pSPMdexnGP2L9", "title":"Idas dataindsamling", "dates":"10. april", "slug":"IdasDataindsamling"},
+  {"id":"5c3VHXB9oKdu2VcdA", "title":"Sunyani 5", "dates":"10. april – 14. maj", "caption":"Idas billeder fra april og maj, nu samlet i ét album."},
+  {"id":"aegA7qZETESuNzL98", "title":"Vand i Ghana", "dates":"12.–14. april", "slug":"VandIGhana"},
+  {"id":"8HVjBcFaZd1h1sLm8", "title":"Mamas begravelse i Akropong", "dates":"16.–19. april", "slug":"MamasBegravelseBlogBilleder"},
+  {"id":"PV3o8bm9QmSmsCwG7", "title":"Påskeferie på Ellis Hideout", "dates":"7.–11. maj", "slug":"PaskeferiePaEllisHideout"},
+  {"id":"ZqNCvDZ8Cbb9C1kG6", "title":"Sunyani 6 · De sidste dage i maj", "dates":"17.–28. maj", "caption":"Idas sidste billeder fra Sunyani."}
 ]

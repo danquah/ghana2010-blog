@@ -1,4 +1,4 @@
-<p>{{ len hugo.Data.albums }} fotoalbum fra Ghana i 2010. Vælg et billede for at åbne albummet i Google Fotos.</p>
+<p>{{ len hugo.Data.albums }} fotoalbum fra Ghana i 2010. Vælg et billede for at åbne albummet.</p>
 <div class="album-grid">
   {{ range $i, $album := hugo.Data.albums }}
     {{ $cover := resources.Get (printf "images/albums/%s.jpg" .id) }}

@@ -30,7 +30,7 @@ publishResources = false
 [params]
 header_image = "images/header.jpeg"
 headerAlt = "Den oprindelige Ghana 2010-header med papir, blade og et kompas."
-slogan = "Vores hverdag i Ghana – 2010"
+slogan = "Vores hverdag i Ghana"
 description = "Indlæg fra et ophold i Ghana i 2010 – hverdagsliv, rejser og møder."
 timeZone = "America/Los_Angeles"
 
