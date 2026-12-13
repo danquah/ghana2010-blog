@@ -126,6 +126,32 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7e5025; outline-offs
 .prose a { text-decoration: underline; text-underline-offset: .15em; }
 .prose p:has(+ :is(ul, ol)) { margin-block-end: 0; }
 .prose img, .prose video { max-width: 100%; height: auto; }
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  gap: 28px 22px;
+  margin-block: 24px 40px;
+}
+.prose .album-card {
+  display: block;
+  padding: 8px 8px 16px;
+  border: 1px solid var(--color-border);
+  background: #fffdf6;
+  box-shadow: 0 3px 6px #392f2510;
+  text-decoration: none;
+  line-height: 1.4;
+}
+.prose .album-card:is(:hover, :focus-visible) {
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 12px #392f2526;
+  text-decoration: none;
+}
+.prose .album-card img { display: block; width: 100%; aspect-ratio: 40 / 21; object-fit: cover; margin: 0 0 14px; }
+.album-card > :not(img) { display: block; margin-inline: 8px; }
+.album-date { color: var(--color-primary); font-size: 14px; }
+.album-card strong { font-size: 20px; color: var(--color-text-main); }
+.album-card:is(:hover, :focus-visible) strong { text-decoration: underline; }
+.album-caption { margin-top: 6px; font-size: 16px; color: var(--color-text-main); }
 .prose figure { margin: 30px 0; }
 .prose .post-image { display: block; width: 75%; margin: 30px auto; }
 .prose .post-image.image-small { display: inline-block; width: 48.5%; margin-inline: .5%; vertical-align: top; }

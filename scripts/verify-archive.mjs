@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import albums from '../data/albums.json' with { type: 'json' };
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { join, relative } from 'node:path';
 import { parseHTML } from 'linkedom';
@@ -71,7 +72,20 @@ for (const entry of inventory.entries) {
     assert.equal(article.querySelectorAll('.archive-comment').length, entry.comments, `${entry.url}: public comment count`);
   }
 
-  const pictures = [...article.querySelectorAll('img')];
+  if (entry.url === '/p/billeder.html') {
+    const cards = [...article.querySelectorAll('a.album-card')];
+    assert.equal(cards.length, albums.length);
+    assert.equal(new Set(albums.map(album => album.id)).size, albums.length);
+    for (const [index, card] of cards.entries()) {
+      const { id, title } = albums[index];
+      assert.equal(card.getAttribute('href'), `https://photos.app.goo.gl/${id}`);
+      assert(card.textContent.includes(title));
+      const src = card.querySelector('img')?.getAttribute('src');
+      assert(src?.includes(`/albums/${id}_`), `Missing cover for ${title}`);
+      await verifyAsset(src, entry.url);
+    }
+  }
+  const pictures = [...article.querySelectorAll('img')].filter(img => !img.closest('.album-card'));
   assert.equal(pictures.length, entry.photos.length, `${entry.url}: photo count`);
   for (const [index, picture] of pictures.entries()) {
     const original = entry.photos[index].file;

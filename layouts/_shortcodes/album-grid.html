@@ -1,0 +1,13 @@
+<p>{{ len hugo.Data.albums }} fotoalbum fra Ghana i 2010. Vælg et billede for at åbne albummet i Google Fotos.</p>
+<div class="album-grid">
+  {{ range $i, $album := hugo.Data.albums }}
+    {{ $cover := resources.Get (printf "images/albums/%s.jpg" .id) }}
+    {{ $thumb := $cover.Fit "800x600 webp q85" }}
+    <a class="album-card" href="https://photos.app.goo.gl/{{ .id }}">
+      <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="" {{ if ge $i 2 }}loading="lazy"{{ end }}>
+      <span class="album-date">{{ .dates }}</span>
+      <strong>{{ .title }}</strong>
+      {{ with .caption }}<span class="album-caption">{{ . }}</span>{{ end }}
+    </a>
+  {{ end }}
+</div>

@@ -577,7 +577,9 @@ async function main(args) {
     entry.internalLinks = [...new Set([...entry.content.matchAll(/href="(\/[^"#?]*)(?:[?#][^"]*)?"/g)].map(match => match[1]).filter(path => paths.has(path)))];
     entry.thumbnail = files[0] ?? '';
     entry.aliases = LEGACY_REDIRECTS.filter(redirect => redirect.to === url).map(redirect => redirect.from);
-    const originalBody = `{{< rawhtml >}}\n${restoreAlbums(entry.content)}\n{{< /rawhtml >}}`;
+    const originalBody = url === '/p/billeder.html'
+      ? '{{< album-grid >}}'
+      : `{{< rawhtml >}}\n${restoreAlbums(entry.content)}\n{{< /rawhtml >}}`;
     const markdown = writeFrontMatter(entry) + originalBody + (entry.comments.length ? '\n\n{{< archive-comments >}}\n' : '\n');
     await mkdir(bundleDir, { recursive: true });
     await writeFile(join(bundleDir, 'index.md'), markdown);
